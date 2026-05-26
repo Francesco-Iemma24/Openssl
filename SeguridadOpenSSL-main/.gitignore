@@ -1,0 +1,11 @@
+# Ignorar carpetas que contienen llaves y certificados
+/keys/
+/keysCert/
+
+# Ignorar archivos sueltos de llaves o configuraciones en la raíz
+/*.pem
+/llave.key
+/openssl.cfg
+
+# Opcional: Archivos temporales o de entorno (si usas un archivo .env en el futuro)
+.env
